@@ -1,0 +1,14 @@
+Conversation with Jane Doe
+https://linkedin.com/in/janedoe
+[2026-04-02 10:15] Jane Doe: Hi, thanks for connecting!
+[2026-04-02 10:20] You: Happy to be connected. How is the new role at Acme going?
+[2026-04-02 10:34] Jane Doe: Going well. We are hiring senior engineers if you know anyone.
+[2026-04-03 09:01] You: I will keep an ear out. Are you open to a quick call next week?
+
+===
+
+Conversation with Rahul Mehta
+https://linkedin.com/in/rahul-mehta
+[2026-03-15 14:02] Rahul Mehta: Appreciate the connect.
+You: Likewise. Saw your post about the launch, congrats.
+[2026-03-16 08:45] Rahul Mehta: Thanks! Would love to swap notes on PM hiring sometime.

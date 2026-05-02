@@ -1,0 +1,52 @@
+{
+  "page_type": "messages",
+  "conversations": [
+    {
+      "conversation": "Jane Doe",
+      "profile_url": "https://linkedin.com/in/janedoe",
+      "messages": [
+        {
+          "sender": "Jane Doe",
+          "message": "Hi, thanks for connecting!",
+          "datetime": "2026-04-02 10:15"
+        },
+        {
+          "sender": "You",
+          "message": "Happy to be connected. How is the new role at Acme going?",
+          "datetime": "2026-04-02 10:20"
+        },
+        {
+          "sender": "Jane Doe",
+          "message": "Going well. We are hiring senior engineers if you know anyone.",
+          "datetime": "2026-04-02 10:34"
+        },
+        {
+          "sender": "You",
+          "message": "I will keep an ear out. Are you open to a quick call next week?",
+          "datetime": "2026-04-03 09:01"
+        }
+      ]
+    },
+    {
+      "conversation": "Rahul Mehta",
+      "profile_url": "https://linkedin.com/in/rahul-mehta",
+      "messages": [
+        {
+          "sender": "Rahul Mehta",
+          "message": "Appreciate the connect.",
+          "datetime": "2026-03-15 14:02"
+        },
+        {
+          "sender": "You",
+          "message": "Likewise. Saw your post about the launch, congrats.",
+          "datetime": null
+        },
+        {
+          "sender": "Rahul Mehta",
+          "message": "Thanks! Would love to swap notes on PM hiring sometime.",
+          "datetime": "2026-03-16 08:45"
+        }
+      ]
+    }
+  ]
+}

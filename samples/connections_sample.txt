@@ -1,0 +1,28 @@
+Jane Doe
+Senior Software Engineer at Acme Corp
+Connected on Apr 2, 2026
+https://linkedin.com/in/janedoe
+
+Rahul Mehta
+Product Manager at Globex
+Connected on Mar 15, 2026
+https://linkedin.com/in/rahul-mehta
+
+Aiko Tanaka
+Data Scientist at Initech
+Connected on Feb 28, 2026
+https://linkedin.com/in/aikotanaka
+
+Marcus Brown
+Founder, BrownLabs
+Connected on Feb 10, 2026
+
+Priya Shah
+Engineering Manager at Hooli
+Connected on Jan 22, 2026
+https://linkedin.com/in/priyashah
+
+Diego Hernandez
+DevOps Lead at Vandelay Industries
+Connected on Jan 5, 2026
+https://linkedin.com/in/diegohernandez

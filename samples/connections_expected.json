@@ -1,0 +1,35 @@
+{
+  "page_type": "connections",
+  "connections": [
+    {
+      "name": "Jane Doe",
+      "connections_accepted_datetime": "Apr 2, 2026",
+      "profile_url": "https://linkedin.com/in/janedoe"
+    },
+    {
+      "name": "Rahul Mehta",
+      "connections_accepted_datetime": "Mar 15, 2026",
+      "profile_url": "https://linkedin.com/in/rahul-mehta"
+    },
+    {
+      "name": "Aiko Tanaka",
+      "connections_accepted_datetime": "Feb 28, 2026",
+      "profile_url": "https://linkedin.com/in/aikotanaka"
+    },
+    {
+      "name": "Marcus Brown",
+      "connections_accepted_datetime": "Feb 10, 2026",
+      "profile_url": null
+    },
+    {
+      "name": "Priya Shah",
+      "connections_accepted_datetime": "Jan 22, 2026",
+      "profile_url": "https://linkedin.com/in/priyashah"
+    },
+    {
+      "name": "Diego Hernandez",
+      "connections_accepted_datetime": "Jan 5, 2026",
+      "profile_url": "https://linkedin.com/in/diegohernandez"
+    }
+  ]
+}
